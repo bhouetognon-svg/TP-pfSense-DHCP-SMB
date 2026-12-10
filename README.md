@@ -89,11 +89,6 @@ Tout le reste est bloqué par la règle implicite de pfSense.
 ![Accès SMB depuis le client](captures/09_client_smb.png)
 -->
 
-## 📋 Fiche de situation et notes
-
-![Fiche de situation](captures/complement/01_fiche_situation.jpg)
-![Notes AD et GPO](captures/complement/03_notes_AD_GPO.jpg)
-
 ## 🧩 Difficultés rencontrées
 *   **VMware** : le Secure Boot refusait les modules `vmmon` et `vmnet`. Il a été désactivé dans le BIOS, après installation des en-têtes du noyau (`linux-headers`).
 *   **Interface web pfSense** : le HTTPS expirait, l'accès s'est fait en HTTP.
